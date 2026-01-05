@@ -7,7 +7,9 @@
   "scripts": {
     "start": "node src/scraper.js",
     "scrape": "node src/scraper.js",
-    "continue": "node src/scraper-continue.js"
+    "continue": "node src/scraper-continue.js",
+    "scrape-mascotas": "node src/scraper-mascotas.js",
+    "continue-mascotas": "node src/scraper-mascotas-continue.js"
   },
   "author": "FMCG Team",
   "license": "UNLICENSED",
