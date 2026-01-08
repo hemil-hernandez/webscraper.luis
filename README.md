@@ -4,7 +4,7 @@ A web scraper built with Puppeteer to extract supplier information from [proveed
 
 ## ⚠️ Disclaimer
 
-**This tool is intended for internal use only by the FMCG Team.**  
+**This tool is intended for internal use only by the H&L Team.**  
 It is not authorized for distribution, commercial use, or use by external parties.
 
 ---
@@ -107,10 +107,18 @@ npm start
 npm run continue
 ```
 
+## How it works + how to change category
+
+See `DOCUMENTATION.md` for:
+
+- How the scraping flow works (pagination → provider pages → Excel output)
+- Exactly which `CONFIG.category.url` you must change to switch categories
+- What else to update (output `.xlsx` name, status file name, start/max pages)
+
 ## License
 
 **UNLICENSED** - Private repository for FMCG Team internal use only.
 
 ---
 
-*Built for FMCG Team © 2026*
+*Built for H&L Team © 2026*

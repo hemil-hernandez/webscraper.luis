@@ -9,7 +9,17 @@
     "scrape": "node src/scraper.js",
     "continue": "node src/scraper-continue.js",
     "scrape-mascotas": "node src/scraper-mascotas.js",
-    "continue-mascotas": "node src/scraper-mascotas-continue.js"
+    "continue-mascotas": "node src/scraper-mascotas-continue.js",
+    "scrape-casa-jardin": "node src/scraper-casa-jardin.js",
+    "continue-casa-jardin": "node src/scraper-casa-jardin-continue.js",
+    "scrape-deportes": "node src/scraper-deportes.js",
+    "continue-deportes": "node src/scraper-deportes-continue.js",
+    "scrape-electrodomesticos": "node src/scraper-electrodomesticos.js",
+    "continue-electrodomesticos": "node src/scraper-electrodomesticos-continue.js",
+    "scrape-limpiadores": "node src/scraper-limpiadores.js",
+    "continue-limpiadores": "node src/scraper-limpiadores-continue.js",
+    "scrape-regalos": "node src/scraper-regalos.js",
+    "continue-regalos": "node src/scraper-regalos-continue.js"
   },
   "author": "FMCG Team",
   "license": "UNLICENSED",
